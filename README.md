@@ -53,3 +53,5 @@ All five ERE passes must succeed. Weighted watchtower majority (≥ 0.5) require
 ## License
 
 Sovereign Source License v1.0
+
+![](https://sovereign-analytics.snapkittywest.workers.dev/canary/RESONANCE-CORE)
